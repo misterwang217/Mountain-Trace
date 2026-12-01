@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx xmlns="http://www.topografix.com/GPX/1/1" version="1.1" creator="ShanJi W3 synthetic">
+  <trk><trkseg>
+    <trkpt lat="30.000000" lon="110.000000"><ele>100</ele></trkpt>
+    <trkpt lat="30.000000" lon="110.001000"><ele>104</ele></trkpt>
+    <trkpt lat="30.000000" lon="110.002000"><ele>108</ele></trkpt>
+  </trkseg></trk>
+</gpx>

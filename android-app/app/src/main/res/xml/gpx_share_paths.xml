@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <cache-path name="recording_camera" path="recording-camera/" />
+    <files-path
+        name="imported_gpx"
+        path="tracks/imported/" />
+    <files-path
+        name="recorded_gpx"
+        path="tracks/recorded/" />
+</paths>

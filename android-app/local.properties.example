@@ -1,0 +1,3 @@
+# Copy to local.properties only if you want to configure the AMap SDK locally.
+# Android Studio can add the SDK location automatically.
+AMAP_API_KEY=

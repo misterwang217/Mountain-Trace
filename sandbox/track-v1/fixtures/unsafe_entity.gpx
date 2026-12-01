@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE gpx [<!ENTITY xxe SYSTEM "file:///not-allowed">]>
+<gpx xmlns="http://www.topografix.com/GPX/1/1" version="1.1" creator="ShanJi W3 synthetic">
+  <trk><trkseg><trkpt lat="30" lon="110"><name>&xxe;</name></trkpt></trkseg></trk>
+</gpx>

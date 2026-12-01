@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx xmlns="http://www.topografix.com/GPX/1/1" version="1.1" creator="ShanJi W3 synthetic">
+  <metadata><desc>Synthetic only. Two tracks and three segments.</desc></metadata>
+  <trk><name>Synthetic A</name>
+    <trkseg>
+      <trkpt lat="0.000000" lon="0.000000"><ele>100</ele><time>2026-09-21T00:00:00Z</time></trkpt>
+      <trkpt lat="0.000000" lon="0.001000"><ele>104</ele><time>2026-09-21T00:01:00Z</time></trkpt>
+    </trkseg>
+    <trkseg>
+      <trkpt lat="0.000000" lon="1.000000"><ele>110</ele><time>2026-09-21T00:03:00Z</time></trkpt>
+      <trkpt lat="0.000000" lon="1.001000"><ele>115</ele><time>2026-09-21T00:04:00Z</time></trkpt>
+    </trkseg>
+  </trk>
+  <trk><name>Synthetic B</name>
+    <trkseg>
+      <trkpt lat="1.000000" lon="0.000000"><ele>90</ele><time>2026-09-21T00:05:00Z</time></trkpt>
+      <trkpt lat="1.000000" lon="0.001000"><ele>94</ele><time>2026-09-21T00:06:00Z</time></trkpt>
+    </trkseg>
+  </trk>
+</gpx>

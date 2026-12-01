@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "defaultPackageId": "synthetic-demo",
+  "packages": [
+    {
+      "id": "synthetic-demo",
+      "directory": "terrain/synthetic-demo",
+      "manifestSha256": "6c4926f4df8d97f7a02ab66a5046e99ef3b61d8d380fc06a8270b6fbd5dd5f98"
+    }
+  ]
+}

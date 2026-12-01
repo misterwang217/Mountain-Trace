@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Shanji Demo" xmlns="http://www.topografix.com/GPX/1/1">
+  <trk>
+    <name>合成演示环线</name>
+    <trkseg>
+      <trkpt lat="0.18700" lon="-20.42500"><ele>74</ele><time>2000-01-01T00:00:00Z</time></trkpt>
+      <trkpt lat="0.18821" lon="-20.42471"><ele>89</ele><time>2000-01-01T00:02:00Z</time></trkpt>
+      <trkpt lat="0.18929" lon="-20.42394"><ele>107</ele><time>2000-01-01T00:04:00Z</time></trkpt>
+      <trkpt lat="0.18996" lon="-20.42272"><ele>124</ele><time>2000-01-01T00:06:00Z</time></trkpt>
+      <trkpt lat="0.19001" lon="-20.42145"><ele>142</ele><time>2000-01-01T00:08:00Z</time></trkpt>
+      <trkpt lat="0.18981" lon="-20.42020"><ele>132</ele><time>2000-01-01T00:10:00Z</time></trkpt>
+      <trkpt lat="0.18926" lon="-20.41930"><ele>116</ele><time>2000-01-01T00:12:00Z</time></trkpt>
+      <trkpt lat="0.18829" lon="-20.41891"><ele>121</ele><time>2000-01-01T00:14:00Z</time></trkpt>
+      <trkpt lat="0.18704" lon="-20.41925"><ele>119</ele><time>2000-01-01T00:16:00Z</time></trkpt>
+      <trkpt lat="0.18601" lon="-20.42010"><ele>102</ele><time>2000-01-01T00:18:00Z</time></trkpt>
+      <trkpt lat="0.18570" lon="-20.42121"><ele>92</ele><time>2000-01-01T00:20:00Z</time></trkpt>
+      <trkpt lat="0.18611" lon="-20.42239"><ele>81</ele><time>2000-01-01T00:22:00Z</time></trkpt>
+      <trkpt lat="0.18649" lon="-20.42369"><ele>79</ele><time>2000-01-01T00:24:00Z</time></trkpt>
+      <trkpt lat="0.18700" lon="-20.42500"><ele>74</ele><time>2000-01-01T00:26:00Z</time></trkpt>
+    </trkseg>
+  </trk>
+</gpx>

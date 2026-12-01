@@ -1,0 +1,41 @@
+{
+  "schema": 2,
+  "packageId": "synthetic-demo",
+  "displayName": "合成地形示例",
+  "crs": "EPSG:4326",
+  "pixelReference": "outer-edges",
+  "bounds": {
+    "west": -140.03,
+    "south": 44.97,
+    "east": -139.97,
+    "north": 45.03
+  },
+  "width": 128,
+  "height": 128,
+  "contourIntervalM": 20,
+  "contourRendering": "vector-per-zoom",
+  "contourPaths": 22,
+  "source": "Procedurally generated mathematical terrain model",
+  "sourceKind": "DTM",
+  "sourceMetadata": {
+    "model": "elliptic Gaussian mound",
+    "baseMeters": 100,
+    "riseMeters": 480,
+    "falloff": 3,
+    "center": [
+      -140.0,
+      45.0
+    ],
+    "axes": [
+      0.024,
+      0.022
+    ]
+  },
+  "sourceSha256": "cdc5d348aa0c553bd45eefbbfdeef07554d374de95bd573293878e1c554f61a6",
+  "verticalReference": "Arbitrary synthetic elevation datum",
+  "attribution": "Synthetic demo terrain generated for this project. No elevation survey data.",
+  "hillshadeSha256": "e5eaccbc1d19ca0fa66cc881e8f6712d69b5545f0e12b44f7e05814e0659ce62",
+  "contoursSha256": "a8060e78392b31314197b986ec8ddf08a8bbd41ad4e336c3d90a395e4a94803d",
+  "minZoom": 11,
+  "maxZoom": 16
+}

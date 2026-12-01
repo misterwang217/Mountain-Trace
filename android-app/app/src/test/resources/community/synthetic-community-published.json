@@ -1,0 +1,31 @@
+{
+  "synthetic": true,
+  "generator": "services.community.gpx_clean.clean_gpx",
+  "trim_start": 1,
+  "trim_end": 1,
+  "policy_version": "gpx-whitelist-v2",
+  "sha256": "b05c3a78b2ea0e0683a62ee2c5965822fbfddc92a540d195aea04b803f1d6371",
+  "byte_size": 284,
+  "point_count": 2,
+  "segment_count": 1,
+  "bounds": [
+    30.001,
+    118.001,
+    30.002,
+    118.002
+  ],
+  "profile": [
+    [
+      [
+        30.001,
+        118.001,
+        110.0
+      ],
+      [
+        30.002,
+        118.002,
+        120.0
+      ]
+    ]
+  ]
+}
