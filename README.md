@@ -4,11 +4,19 @@
 
 **Offline-first Android hiking log · GPX import · Route history.** Record a hike, compare it with your planned route, and keep the original route reference even if the plan changes later.
 
-- **先看效果，不用装 App：** 下方是[合成样例的轨迹与海拔预览](./docs/demo-preview.png)，也可[下载演示 GPX](https://raw.githubusercontent.com/misterwang217/shanji-v2/main/demo/demo-hike.gpx)，用常用 GPX 查看器打开。
+- **先看效果，不用装 App：** 下方是真机界面。也可以看[合成样例的轨迹与海拔预览](./docs/demo-preview.png)，也可[下载演示 GPX](https://raw.githubusercontent.com/misterwang217/shanji-v2/main/demo/demo-hike.gpx)，用常用 GPX 查看器打开。
 - **想在 Android 上体验：** [按构建说明运行 Debug 版](#构建与测试)。体验本机轨迹轮廓不需要在线底图密钥。
 - **想读工程实现：** 从[参考路线快照](./docs/reference-route-snapshot.md)开始，看修改计划路线后，历史活动为什么仍保留原来的参考路线。
 
-![合成演示 GPX 的轨迹轮廓与海拔曲线](docs/demo-preview.png)
+## 真机界面 · Product screenshots
+
+<p align="center">
+ <img src="docs/screenshots/home.png" width="245" alt="山迹首页：开始记录、个人路线库与最近活动">
+ <img src="docs/screenshots/activity.png" width="245" alt="活动详情：实际轨迹、距离、用时与海拔曲线">
+ <img src="docs/screenshots/route-library.png" width="245" alt="计划路线详情：查看海拔并选择出发参考">
+</p>
+
+**首页与记录 → 活动复盘 → 计划路线。** 从开始记录，到回看实际走过的轨迹，再把计划路线设为下一次出发的参考。三张都是开发阶段的 Android 真机截图，未重绘界面；截图中的路线和统计只用于说明交互，不代表定位精度。公开体验包不带在线底图配置，默认可体验本机轨迹轮廓。
 
 ## 体验主要流程
 
