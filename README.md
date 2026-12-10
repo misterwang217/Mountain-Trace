@@ -5,7 +5,7 @@
 **Offline-first Android hiking log · GPX import · Route history.** Record a hike, compare it with your planned route, and keep the original route reference even if the plan changes later.
 
 - **先看效果，不用装 App：** 下方是真机界面。也可以看[合成样例的轨迹与海拔预览](./docs/demo-preview.png)，也可[下载演示 GPX](https://raw.githubusercontent.com/misterwang217/shanji-v2/main/demo/demo-hike.gpx)，用常用 GPX 查看器打开。
-- **想在 Android 上体验：** [按构建说明运行 Debug 版](#构建与测试)。体验本机轨迹轮廓不需要在线底图密钥。
+- **想在 Android 上体验：** [直接下载 APK](https://github.com/misterwang217/shanji-v2/releases/download/v2-preview.1/shanji-v2-preview.apk)（Android 8.0+，约 69 MB）。这是不含在线底图密钥的 Debug 体验版，可查看本机轨迹轮廓。[版本说明](https://github.com/misterwang217/shanji-v2/releases/tag/v2-preview.1) · [自行构建](#构建与测试)。
 - **想读工程实现：** 从[参考路线快照](./docs/reference-route-snapshot.md)开始，看修改计划路线后，历史活动为什么仍保留原来的参考路线。
 
 ## 真机界面 · Product screenshots
