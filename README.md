@@ -1,6 +1,12 @@
-# 山迹 V2
+# 山迹 V2 · Shanji Hiking Tracker
 
 山迹是一个本地 Android 徒步工具，可记录实际轨迹、管理计划路线，并在活动结束后回看距离、用时和海拔。应用使用 Kotlin、Jetpack Compose、Room、Android LocationManager 和高德地图 SDK。
+
+**Offline-first Android hiking log · GPX import · Route history.** Record a hike, compare it with your planned route, and keep the original route reference even if the plan changes later.
+
+- **先看效果，不用装 App：** 下方是[合成样例的轨迹与海拔预览](./docs/demo-preview.png)，也可[下载演示 GPX](https://raw.githubusercontent.com/misterwang217/shanji-v2/main/demo/demo-hike.gpx)，用常用 GPX 查看器打开。
+- **想在 Android 上体验：** [按构建说明运行 Debug 版](#构建与测试)。体验本机轨迹轮廓不需要在线底图密钥。
+- **想读工程实现：** 从[参考路线快照](./docs/reference-route-snapshot.md)开始，看修改计划路线后，历史活动为什么仍保留原来的参考路线。
 
 ![合成演示 GPX 的轨迹轮廓与海拔曲线](docs/demo-preview.png)
 
@@ -19,6 +25,11 @@
 - [轨迹分析](android-app/app/src/main/java/com/example/shanji/dev/domain/track/TrackAnalyzer.kt) 计算轨迹统计，[路线跟随](android-app/app/src/main/java/com/example/shanji/dev/navigation/RouteFollowing.kt) 根据定位和参考路线更新进度。
 
 ## 构建与测试
+
+```sh
+git clone https://github.com/misterwang217/shanji-v2.git
+cd shanji-v2
+```
 
 使用 JDK 17 和已安装 Android SDK Platform 37 的 Android Studio。用 Android Studio 打开 `android-app` 生成本机配置，也可以将 `android-app/local.properties.example` 复制为同目录的 `local.properties` 并填写 SDK 路径。应用要求 Android 8.0（API 26）或更高版本。在 Windows 上运行单元测试时，建议把项目放在只含 ASCII 字符的路径下。
 
