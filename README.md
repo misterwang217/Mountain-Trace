@@ -1,4 +1,4 @@
-# 山迹 · Shanji Hiking Tracker
+# 山迹 · Mountain Trace Hiking Tracker
 
 山迹是一个本地 Android 徒步工具，可记录实际轨迹、管理计划路线，并在活动结束后回看距离、用时和海拔。应用使用 Kotlin、Jetpack Compose、Room、Android LocationManager 和高德地图 SDK。
 
